@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-04 20:17",
+  "generated": "2026-12-05 08:17",
   "total_prompts": 2846,
   "activation": {
     "top_neurons": [
@@ -11,7 +11,7 @@
         "prompts": 214,
         "depth": 542,
         "days": 53,
-        "retention": 0.72
+        "retention": 0.71
       },
       {
         "id": "skill_node",
@@ -20,7 +20,7 @@
         "prompts": 195,
         "depth": 435,
         "days": 55,
-        "retention": 0.73
+        "retention": 0.72
       },
       {
         "id": "future_ai_ml",
@@ -38,7 +38,7 @@
         "prompts": 105,
         "depth": 189,
         "days": 40,
-        "retention": 0.65
+        "retention": 0.64
       },
       {
         "id": "skill_testing",
@@ -47,7 +47,7 @@
         "prompts": 68,
         "depth": 122,
         "days": 28,
-        "retention": 0.54
+        "retention": 0.53
       },
       {
         "id": "skill_git_workflow",
@@ -56,7 +56,7 @@
         "prompts": 53,
         "depth": 123,
         "days": 21,
-        "retention": 0.43
+        "retention": 0.42
       },
       {
         "id": "skill_canvas",
@@ -331,56 +331,56 @@
     {
       "id": "skill_data_decision",
       "label": "데이터 기반 의사결정",
-      "days_since": 52,
+      "days_since": 53,
       "retention": 0.27,
       "status": "fading"
     },
     {
       "id": "skill_testing",
       "label": "테스트 코드",
-      "days_since": 35,
-      "retention": 0.54,
+      "days_since": 36,
+      "retention": 0.53,
       "status": "weakening"
     },
     {
       "id": "skill_svelte",
       "label": "Svelte",
-      "days_since": 179,
+      "days_since": 180,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "skill_design_system",
       "label": "디자인 시스템",
-      "days_since": 107,
+      "days_since": 108,
       "retention": 0.03,
       "status": "fading"
     },
     {
       "id": "skill_solidity",
       "label": "Solidity",
-      "days_since": 85,
+      "days_since": 86,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "skill_go",
       "label": "Go",
-      "days_since": 119,
+      "days_since": 120,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "proj_newtown",
       "label": "newtown Race",
-      "days_since": 158,
+      "days_since": 159,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "skill_typescript",
       "label": "TypeScript",
-      "days_since": 84,
+      "days_since": 85,
       "retention": 0.06,
       "status": "fading"
     }
