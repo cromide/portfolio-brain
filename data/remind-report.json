@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-19 20:17",
+  "generated": "2026-12-20 08:17",
   "total_prompts": 2846,
   "activation": {
     "top_neurons": [
@@ -38,7 +38,7 @@
         "prompts": 105,
         "depth": 189,
         "days": 40,
-        "retention": 0.54
+        "retention": 0.53
       },
       {
         "id": "skill_testing",
@@ -47,7 +47,7 @@
         "prompts": 68,
         "depth": 122,
         "days": 28,
-        "retention": 0.41
+        "retention": 0.4
       },
       {
         "id": "skill_git_workflow",
@@ -74,7 +74,7 @@
         "prompts": 46,
         "depth": 105,
         "days": 24,
-        "retention": 0.28
+        "retention": 0.27
       },
       {
         "id": "skill_svelte",
@@ -331,56 +331,56 @@
     {
       "id": "skill_data_decision",
       "label": "데이터 기반 의사결정",
-      "days_since": 67,
-      "retention": 0.19,
+      "days_since": 68,
+      "retention": 0.18,
       "status": "fading"
     },
     {
       "id": "skill_nextauth",
       "label": "NextAuth.js",
-      "days_since": 50,
-      "retention": 0.54,
+      "days_since": 51,
+      "retention": 0.53,
       "status": "weakening"
     },
     {
       "id": "skill_testing",
       "label": "테스트 코드",
-      "days_since": 50,
-      "retention": 0.41,
+      "days_since": 51,
+      "retention": 0.4,
       "status": "weakening"
     },
     {
       "id": "skill_svelte",
       "label": "Svelte",
-      "days_since": 194,
+      "days_since": 195,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "skill_design_system",
       "label": "디자인 시스템",
-      "days_since": 122,
+      "days_since": 123,
       "retention": 0.02,
       "status": "fading"
     },
     {
       "id": "skill_solidity",
       "label": "Solidity",
-      "days_since": 100,
+      "days_since": 101,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "skill_go",
       "label": "Go",
-      "days_since": 134,
+      "days_since": 135,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "proj_newtown",
       "label": "newtown Race",
-      "days_since": 173,
+      "days_since": 174,
       "retention": 0.0,
       "status": "fading"
     }
