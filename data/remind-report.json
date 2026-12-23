@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-22 08:17",
+  "generated": "2026-12-24 08:22",
   "total_prompts": 2846,
   "activation": {
     "top_neurons": [
@@ -11,7 +11,7 @@
         "prompts": 214,
         "depth": 542,
         "days": 53,
-        "retention": 0.61
+        "retention": 0.6
       },
       {
         "id": "skill_node",
@@ -20,7 +20,7 @@
         "prompts": 195,
         "depth": 435,
         "days": 55,
-        "retention": 0.62
+        "retention": 0.61
       },
       {
         "id": "future_ai_ml",
@@ -29,7 +29,7 @@
         "prompts": 147,
         "depth": 369,
         "days": 59,
-        "retention": 0.64
+        "retention": 0.63
       },
       {
         "id": "skill_nextauth",
@@ -38,7 +38,7 @@
         "prompts": 105,
         "depth": 189,
         "days": 40,
-        "retention": 0.52
+        "retention": 0.5
       },
       {
         "id": "skill_testing",
@@ -47,7 +47,7 @@
         "prompts": 68,
         "depth": 122,
         "days": 28,
-        "retention": 0.39
+        "retention": 0.37
       },
       {
         "id": "skill_git_workflow",
@@ -56,7 +56,7 @@
         "prompts": 53,
         "depth": 123,
         "days": 21,
-        "retention": 0.28
+        "retention": 0.27
       },
       {
         "id": "skill_canvas",
@@ -74,7 +74,7 @@
         "prompts": 46,
         "depth": 105,
         "days": 24,
-        "retention": 0.26
+        "retention": 0.25
       },
       {
         "id": "skill_svelte",
@@ -331,56 +331,56 @@
     {
       "id": "skill_data_decision",
       "label": "데이터 기반 의사결정",
-      "days_since": 70,
+      "days_since": 72,
       "retention": 0.17,
       "status": "fading"
     },
     {
       "id": "skill_nextauth",
       "label": "NextAuth.js",
-      "days_since": 53,
-      "retention": 0.52,
+      "days_since": 55,
+      "retention": 0.5,
       "status": "weakening"
     },
     {
       "id": "skill_testing",
       "label": "테스트 코드",
-      "days_since": 53,
-      "retention": 0.39,
+      "days_since": 55,
+      "retention": 0.37,
       "status": "weakening"
     },
     {
       "id": "skill_svelte",
       "label": "Svelte",
-      "days_since": 197,
+      "days_since": 199,
       "retention": 0.0,
       "status": "fading"
     },
     {
+      "id": "skill_uxui",
+      "label": "UX/UI 설계",
+      "days_since": 55,
+      "retention": 0.6,
+      "status": "weakening"
+    },
+    {
       "id": "skill_design_system",
       "label": "디자인 시스템",
-      "days_since": 125,
-      "retention": 0.02,
+      "days_since": 127,
+      "retention": 0.01,
       "status": "fading"
     },
     {
       "id": "skill_solidity",
       "label": "Solidity",
-      "days_since": 103,
+      "days_since": 105,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "skill_go",
       "label": "Go",
-      "days_since": 137,
-      "retention": 0.0,
-      "status": "fading"
-    },
-    {
-      "id": "proj_newtown",
-      "label": "newtown Race",
-      "days_since": 176,
+      "days_since": 139,
       "retention": 0.0,
       "status": "fading"
     }
