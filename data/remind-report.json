@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-24 20:17",
+  "generated": "2026-12-25 08:21",
   "total_prompts": 2846,
   "activation": {
     "top_neurons": [
@@ -11,7 +11,7 @@
         "prompts": 214,
         "depth": 542,
         "days": 53,
-        "retention": 0.6
+        "retention": 0.59
       },
       {
         "id": "skill_node",
@@ -20,7 +20,7 @@
         "prompts": 195,
         "depth": 435,
         "days": 55,
-        "retention": 0.61
+        "retention": 0.6
       },
       {
         "id": "future_ai_ml",
@@ -29,7 +29,7 @@
         "prompts": 147,
         "depth": 369,
         "days": 59,
-        "retention": 0.63
+        "retention": 0.62
       },
       {
         "id": "skill_nextauth",
@@ -56,7 +56,7 @@
         "prompts": 53,
         "depth": 123,
         "days": 21,
-        "retention": 0.27
+        "retention": 0.26
       },
       {
         "id": "skill_canvas",
@@ -331,56 +331,56 @@
     {
       "id": "skill_data_decision",
       "label": "데이터 기반 의사결정",
-      "days_since": 72,
-      "retention": 0.17,
+      "days_since": 73,
+      "retention": 0.16,
       "status": "fading"
     },
     {
       "id": "skill_nextauth",
       "label": "NextAuth.js",
-      "days_since": 55,
+      "days_since": 56,
       "retention": 0.5,
       "status": "weakening"
     },
     {
       "id": "skill_testing",
       "label": "테스트 코드",
-      "days_since": 55,
+      "days_since": 56,
       "retention": 0.37,
       "status": "weakening"
     },
     {
       "id": "skill_svelte",
       "label": "Svelte",
-      "days_since": 199,
+      "days_since": 200,
       "retention": 0.0,
+      "status": "fading"
+    },
+    {
+      "id": "skill_design_system",
+      "label": "디자인 시스템",
+      "days_since": 128,
+      "retention": 0.01,
       "status": "fading"
     },
     {
       "id": "skill_uxui",
       "label": "UX/UI 설계",
-      "days_since": 55,
-      "retention": 0.6,
+      "days_since": 56,
+      "retention": 0.59,
       "status": "weakening"
-    },
-    {
-      "id": "skill_design_system",
-      "label": "디자인 시스템",
-      "days_since": 127,
-      "retention": 0.01,
-      "status": "fading"
     },
     {
       "id": "skill_solidity",
       "label": "Solidity",
-      "days_since": 105,
+      "days_since": 106,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "skill_go",
       "label": "Go",
-      "days_since": 139,
+      "days_since": 140,
       "retention": 0.0,
       "status": "fading"
     }
