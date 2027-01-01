@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2027-01-01 08:17",
+  "generated": "2027-01-01 20:18",
   "total_prompts": 2846,
   "activation": {
     "top_neurons": [
@@ -364,17 +364,17 @@
       "status": "fading"
     },
     {
-      "id": "skill_uxui",
-      "label": "UX/UI 설계",
-      "days_since": 63,
-      "retention": 0.55,
-      "status": "weakening"
-    },
-    {
       "id": "future_ai_ml",
       "label": "AI/ML 심화",
       "days_since": 63,
       "retention": 0.59,
+      "status": "weakening"
+    },
+    {
+      "id": "skill_uxui",
+      "label": "UX/UI 설계",
+      "days_since": 63,
+      "retention": 0.55,
       "status": "weakening"
     },
     {
