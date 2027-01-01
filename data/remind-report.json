@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2027-01-01 20:18",
+  "generated": "2027-01-02 08:31",
   "total_prompts": 2846,
   "activation": {
     "top_neurons": [
@@ -29,7 +29,7 @@
         "prompts": 147,
         "depth": 369,
         "days": 59,
-        "retention": 0.59
+        "retention": 0.58
       },
       {
         "id": "skill_nextauth",
@@ -331,58 +331,58 @@
     {
       "id": "skill_data_decision",
       "label": "데이터 기반 의사결정",
-      "days_since": 80,
-      "retention": 0.14,
+      "days_since": 81,
+      "retention": 0.13,
       "status": "fading"
-    },
-    {
-      "id": "skill_node",
-      "label": "Node/Express",
-      "days_since": 63,
-      "retention": 0.56,
-      "status": "weakening"
     },
     {
       "id": "skill_nextauth",
       "label": "NextAuth.js",
-      "days_since": 63,
+      "days_since": 64,
       "retention": 0.45,
+      "status": "weakening"
+    },
+    {
+      "id": "skill_node",
+      "label": "Node/Express",
+      "days_since": 64,
+      "retention": 0.56,
       "status": "weakening"
     },
     {
       "id": "skill_testing",
       "label": "테스트 코드",
-      "days_since": 63,
+      "days_since": 64,
       "retention": 0.32,
       "status": "weakening"
     },
     {
       "id": "skill_svelte",
       "label": "Svelte",
-      "days_since": 207,
+      "days_since": 208,
       "retention": 0.0,
       "status": "fading"
     },
     {
       "id": "future_ai_ml",
       "label": "AI/ML 심화",
-      "days_since": 63,
-      "retention": 0.59,
-      "status": "weakening"
-    },
-    {
-      "id": "skill_uxui",
-      "label": "UX/UI 설계",
-      "days_since": 63,
-      "retention": 0.55,
+      "days_since": 64,
+      "retention": 0.58,
       "status": "weakening"
     },
     {
       "id": "skill_design_system",
       "label": "디자인 시스템",
-      "days_since": 135,
+      "days_since": 136,
       "retention": 0.01,
       "status": "fading"
+    },
+    {
+      "id": "skill_uxui",
+      "label": "UX/UI 설계",
+      "days_since": 64,
+      "retention": 0.55,
+      "status": "weakening"
     }
   ],
   "dependency_violations": [
